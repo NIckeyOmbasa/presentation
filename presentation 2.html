@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBET in Kenya: Challenges and Solutions</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .slide-container {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .slide {
+            display: none;
+            width: 100%;
+            max-width: 800px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+        .slide.active {
+            display: block;
+        }
+        h1 {
+            color: #006400; /* Kenyan flag green */
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #8B0000; /* Kenyan flag red */
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+        p, ul {
+            text-align: left;
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 40px;
+        }
+        .nav-buttons {
+            margin-top: 20px;
+        }
+        .nav-buttons button {
+            padding: 10px 20px;
+            margin: 0 10px;
+            background-color: #006400;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        .nav-buttons button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        .nav-buttons button:hover:not(:disabled) {
+            background-color: #004d00;
+        }
+        .visual {
+            max-width: 100%;
+            height: auto;
+            margin: 20px 0;
+        }
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            h2 {
+                font-size: 1.4em;
+            }
+            p, ul {
+                font-size: 1em;
+            }
+            .slide {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide active" id="slide-1">
+            <h1>CBET in Kenya: Challenges and Solutions</h1>
+            <h2>Transforming TVET for a Skilled Workforce</h2>
+            <p>Presented by: Group 8<br>Date: August 4, 2025</p>
+            <img class="visual" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=600&h=300&fit=crop" alt="Students in a classroom setting">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()" disabled>Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-2">
+            <h1>Challenge 1: Inadequate Teacher Training</h1>
+            <h2>Description</h2>
+            <p>Educators lack training in CBET pedagogy, struggling to shift from rote learning to learner-centered approaches, especially in universities.</p>
+            <h2>Solution</h2>
+            <ul>
+                <li>Provide in-service training on CBET pedagogy.</li>
+                <li>Conduct workshops with local and international partners.</li>
+                <li>Introduce standardized professional development programs.</li>
+            </ul>
+            <img class="visual" src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=600&h=300&fit=crop" alt="Teacher training workshop">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-3">
+            <h1>Challenge 2: Insufficient Resources</h1>
+            <h2>Description</h2>
+            <p>TVET institutions, especially in rural areas, lack modern classrooms, labs, and digital tools for CBET's hands-on approach.</p>
+            <h2>Solution</h2>
+            <ul>
+                <li>Invest in modern equipment and digital tools.</li>
+                <li>Partner with county governments to address rural disparities.</li>
+                <li>Subsidize training costs with scholarships.</li>
+            </ul>
+            <img class="visual" src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=300&fit=crop" alt="Modern laboratory equipment">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-4">
+            <h1>Challenge 3: High Cost of Training</h1>
+            <h2>Description</h2>
+            <p>High tuition and upkeep costs limit access to CBET programs for low-income youth.</p>
+            <h2>Solution</h2>
+            <ul>
+                <li>Subsidize training costs.</li>
+                <li>Expand access to scholarships or financial aid.</li>
+                <li>Target low-income and rural youth for support.</li>
+            </ul>
+            <img class="visual" src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=600&h=300&fit=crop" alt="Students receiving financial aid">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-5">
+            <h1>Challenge 4: Large Class Sizes</h1>
+            <h2>Description</h2>
+            <p>High student-to-teacher ratios hinder individualized attention and competency assessment.</p>
+            <h2>Solution</h2>
+            <ul>
+                <li>Align class sizes with standards (e.g., 1:45 ratio).</li>
+                <li>Hire more qualified trainers.</li>
+                <li>Ensure personalized attention for students.</li>
+            </ul>
+            <img class="visual" src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=600&h=300&fit=crop" alt="Crowded classroom">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-6">
+            <h1>Challenge 5: Lack of Industry Collaboration</h1>
+            <h2>Description</h2>
+            <p>Limited industry engagement results in curricula misaligned with market needs.</p>
+            <h2>Solution</h2>
+            <ul>
+                <li>Develop demand-driven curricula with industry input.</li>
+                <li>Offer tax incentives for apprenticeships.</li>
+                <li>Implement work-integrated learning programs.</li>
+            </ul>
+            <img class="visual" src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&h=300&fit=crop" alt="Industry professionals in meeting">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-7">
+            <h1>Challenge 6: Low Trainer Motivation</h1>
+            <h2>Description</h2>
+            <p>Low pay and poor working conditions demotivate trainers, impacting CBET quality.</p>
+            <h2>Solution</h2>
+            <ul>
+                <li>Offer competitive salaries and incentives.</li>
+                <li>Establish Teaching and Learning Centers (TLCs).</li>
+                <li>Provide professional growth opportunities.</li>
+            </ul>
+            <img class="visual" src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=600&h=300&fit=crop" alt="Motivated teacher in classroom">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-8">
+            <h1>Challenge 7: Low Public Perception</h1>
+            <h2>Description</h2>
+            <p>TVET and CBET face stigma as inferior to university education, reducing enrollment.</p>
+            <h2>Solution</h2>
+            <ul>
+                <li>Launch awareness campaigns on TVET's value.</li>
+                <li>Showcase CBET graduate success stories.</li>
+                <li>Engage parents and communities to boost enrollment.</li>
+            </ul>
+            <img class="visual" src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&h=300&fit=crop" alt="Community awareness campaign">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-9">
+            <h1>Challenge 8: Policy and Implementation Gaps</h1>
+            <h2>Description</h2>
+            <p>Inconsistent policy implementation due to unclear guidelines and bureaucratic inefficiencies.</p>
+            <h2>Solution</h2>
+            <ul>
+                <li>Develop clear CBET policy guidelines.</li>
+                <li>Ensure stakeholder coordination (e.g., Ministry, TVET CDACC).</li>
+                <li>Conduct regular implementation audits.</li>
+            </ul>
+            <img class="visual" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=300&fit=crop" alt="Policy documents and planning">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-10">
+            <h1>Challenge 9: Limited Digital Literacy</h1>
+            <h2>Description</h2>
+            <p>Low digital literacy and inadequate technological infrastructure limit CBET's innovative approaches.</p>
+            <h2>Solution</h2>
+            <ul>
+                <li>Invest in digital infrastructure (e.g., smart boards).</li>
+                <li>Train teachers and students in digital literacy.</li>
+                <li>Integrate online learning platforms.</li>
+            </ul>
+            <img class="visual" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=300&fit=crop" alt="Digital classroom with technology">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-11">
+            <h1>Conclusion</h1>
+            <p>CBET can transform Kenya's TVET sector, reduce youth unemployment, and enhance global competitiveness. Addressing these challenges through targeted solutions will empower Kenya's youth and align education with industry needs.</p>
+            <img class="visual" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&h=300&fit=crop" alt="Diverse group of graduates celebrating">
+            <div class="nav-buttons">
+                <button onclick="prevSlide()">Previous</button>
+                <button onclick="nextSlide()" disabled>Next</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 1;
+        const totalSlides = document.querySelectorAll('.slide').length;
+
+        function showSlide(slideNumber) {
+            document.querySelectorAll('.slide').forEach(slide => slide.classList.remove('active'));
+            document.getElementById(`slide-${slideNumber}`).classList.add('active');
+
+            // Enable/disable navigation buttons
+            document.querySelector('.nav-buttons button[onclick="prevSlide()"]').disabled = slideNumber === 1;
+            document.querySelector('.nav-buttons button[onclick="nextSlide()"]').disabled = slideNumber === totalSlides;
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 1) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        }
+
+        // Initialize the first slide
+        showSlide(currentSlide);
+    </script>
+</body>
+</html>
